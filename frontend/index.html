@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>CloudChat | SET 472</title><link rel="stylesheet" href="styles.css"><script src="config.js"></script><script src="app.js" defer></script></head>
+<body>
+<header class="top"><div class="brand"><span class="logo">C</span><div>CloudChat <small>SET 472 · Cloud Computing</small></div></div><div id="identity"></div></header>
+<main>
+<section id="auth" class="auth">
+<div class="intro"><span class="eyebrow">AWS SERVERLESS MESSAGING</span><h1>Good conversations.<br>Anywhere.</h1><p>Connect your team in real time, share files, and stay in sync. Secure by design, powered by the cloud.</p><div class="features"><span>● Live conversations</span><span>● Private group spaces</span><span>● Secure file sharing</span></div></div>
+<div class="auth-card"><h2 id="authTitle">Welcome back</h2><p id="authSubtitle">Sign in to your CloudChat account.</p>
+<form id="authForm"><label>Email<input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+<label id="passwordLabel">Password<input id="password" type="password" autocomplete="current-password" required minlength="8" placeholder="Your password"></label>
+<label id="codeLabel" hidden>Verification code<input id="code" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit code"></label>
+<button class="primary" id="authSubmit" type="submit">Sign in</button></form>
+<p id="authError" role="status"></p><button class="link" type="button" id="authSwitch">Create an account</button><button class="link" type="button" id="verifySwitch">Verify email</button><button class="link" type="button" id="forgotSwitch">Forgot password?</button>
+</div></section>
+<section id="workspace" class="workspace" hidden>
+<aside class="sidebar"><div class="side-head"><h2>Groups</h2><button id="refreshGroups" title="Refresh groups" aria-label="Refresh groups">↻</button></div>
+<div class="group-actions"><button id="createGroup" class="primary">+ Create</button><button id="joinGroup">Join</button></div>
+<div id="groupList" aria-label="Your groups"></div><div class="side-footer"><span id="connection" class="status">Connecting…</span><button id="logout">Sign out</button></div></aside>
+<section class="chat"><div class="chat-head"><div><h2 id="groupTitle">Select a conversation</h2><p id="groupInfo">Create or join a group to get started.</p></div><button id="invite" hidden>Copy invite</button><button id="profile">Edit name</button></div>
+<div id="messages" class="messages" role="log" aria-live="polite"><div class="empty">Your conversations will appear here.</div></div>
+<div id="memberList" class="members"></div><div class="compose"><div id="attachment" hidden></div><form id="messageForm"><button type="button" id="attach" title="Attach a file" disabled>＋</button><input type="file" id="file" hidden><input id="messageInput" aria-label="Message" placeholder="Write a message…" maxlength="2000" disabled><button class="primary" id="send" type="submit" disabled>Send ➜</button></form><p id="chatError" role="status"></p></div></section>
+</section>
+</main>
+<dialog id="modal"><form id="modalForm"><h2 id="modalTitle"></h2><p id="modalDescription"></p><label id="modalLabel">Name<input id="modalInput" required maxlength="100"></label><div class="modal-actions"><button type="button" id="modalCancel">Cancel</button><button type="submit" class="primary">Continue</button></div><p id="modalError" role="status"></p></form></dialog>
+<footer>CloudChat · Secure group messaging · AWS Cloud Project</footer>
+</body></html>

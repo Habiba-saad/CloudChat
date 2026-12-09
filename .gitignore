@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.zip
+deployment-outputs.json
+.env
+load-results*.json
